@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+}
+/*border box es caja de borde*/
+
+img{
+    width: 235px;
+    height: 250px
+}
+
+.texto-oscuro{
+    color:#0D3140;
+    font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal
+}
+.col-sm-3{
+  color: #F2EBDC;
+  font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style:normal
+}
+
+.col-sm-9{
+    color:#F2EBDC;
+    font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal
+}
+
+.h4{
+    color:#0D3140;
+    font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal
+}
+
+.h6{
+    color: #0D3140;
+    font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal
+}
+
+div1{
+     width: 5;
+    height:5px;
+    background-color:#F2EBDC;
+}
+   
+div2{
+    width: 10;
+    height:5px;
+    background-color:#0D3140;
+}
+   
